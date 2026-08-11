@@ -1,4 +1,4 @@
-## Hi there 👋
+## Coming Soon
 
 <!--
 **verila-protocol/verila-protocol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
